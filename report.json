@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-28T17:53:13.426858+00:00",
+  "generated_at": "2026-11-28T23:11:19.697456+00:00",
   "network": {
     "health": "ok",
-    "slot": 475044430,
-    "block_height": 475044428,
+    "slot": 475133699,
+    "block_height": 475133697,
     "epoch": 1099,
-    "epoch_slot_index": 276432,
+    "epoch_slot_index": 365700,
     "epoch_slots_total": 432000,
-    "epoch_progress_pct": 63.99,
-    "tps": 1536.33,
-    "slot_time_ms": 216.6,
+    "epoch_progress_pct": 84.65,
+    "tps": 1086.68,
+    "slot_time_ms": 212.0,
     "active_validators": 655,
     "delinquent_validators": 10,
     "total_stake_sol": 423439966.8,
@@ -21,133 +21,133 @@
         "vote_pubkey": "he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk",
         "stake_sol": 16820638.6,
         "commission_pct": 0,
-        "last_vote": 475044432
+        "last_vote": 475133700
       },
       {
         "node_pubkey": "Fd7btgySsrjuo25CJCj7oE7VPMyezDhnx7pZkj2v69Nk",
         "vote_pubkey": "CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1",
         "stake_sol": 15937963.5,
         "commission_pct": 7,
-        "last_vote": 475044432
+        "last_vote": 475133700
       },
       {
         "node_pubkey": "DRpbCBMxVnDK7maPM5tGv6MvB3v1sRMC86PZ8okm21hy",
         "vote_pubkey": "3N7s9zXMZ4QqvHQR15t5GNHyqc89KduzMP7423eWiD5g",
         "stake_sol": 12430258.7,
         "commission_pct": 0,
-        "last_vote": 475044432
+        "last_vote": 475133700
       },
       {
         "node_pubkey": "E1r4Psq84tHfQ6aPTvvDka4U3u8zPVD7gEUrH25RdxHL",
         "vote_pubkey": "8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD",
         "stake_sol": 10239620.8,
         "commission_pct": 0,
-        "last_vote": 475044432
+        "last_vote": 475133700
       },
       {
         "node_pubkey": "7jtWrBuj9k2E5RnoHGWSBosBwqwjZMvEnhe9qGLJdhT4",
         "vote_pubkey": "51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm",
         "stake_sol": 9920125.5,
         "commission_pct": 10,
-        "last_vote": 475044432
+        "last_vote": 475133700
       },
       {
         "node_pubkey": "JUPiTERkf97eKN222JwY7bkpWuJnwqKtT44fsbJfhkr",
         "vote_pubkey": "CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb",
         "stake_sol": 9625966.5,
         "commission_pct": 5,
-        "last_vote": 475044432
+        "last_vote": 475133700
       },
       {
         "node_pubkey": "C8Bey3LKVJHVqN6xPTeW8WJfUgFQAeGNBpT4Rp99JP1k",
         "vote_pubkey": "26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx",
         "stake_sol": 9299547.5,
         "commission_pct": 7,
-        "last_vote": 475044432
+        "last_vote": 475133700
       },
       {
         "node_pubkey": "EvnRmnMrd69kFdbLMxWkTn1icZ7DCceRhvmb2SJXqDo4",
         "vote_pubkey": "9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF",
         "stake_sol": 8045358.4,
         "commission_pct": 7,
-        "last_vote": 475044432
+        "last_vote": 475133700
       },
       {
         "node_pubkey": "Awes4Tr6TX8JDzEhCZY2QVNimT6iD1zWHzf1vNyGvpLM",
         "vote_pubkey": "DumiCKHVqoCQKD8roLApzR5Fit8qGV5fVQsJV9sTZk4a",
         "stake_sol": 6973110.1,
         "commission_pct": 0,
-        "last_vote": 475044432
+        "last_vote": 475133700
       },
       {
         "node_pubkey": "9eGrDohdNTAo61DRHyfMuqKWXqYnA3i254Wiszxe8FoY",
         "vote_pubkey": "CvSb7wdQAFpHuSpTYTJnX5SYH4hCfQ9VuGnqrKaKwycB",
         "stake_sol": 6346579.3,
         "commission_pct": 5,
-        "last_vote": 475044432
+        "last_vote": 475133700
       }
     ],
     "supply": {
-      "total_sol": 638346320.36,
-      "circulating_sol": 592430393.36,
-      "non_circulating_sol": 45915927.0
+      "total_sol": 638346225.87,
+      "circulating_sol": 592430297.89,
+      "non_circulating_sol": 45915927.98
     }
   },
   "market": {
-    "tvl_usd": 4580078171.22,
-    "dex_volume_24h_usd": 1031504044.38,
-    "dex_volume_7d_usd": 8997528446.32,
-    "dex_volume_change_1d_pct": 18.48,
-    "stablecoins_usd": 13168206500.71,
+    "tvl_usd": 4572857661.9,
+    "dex_volume_24h_usd": 1031541693.38,
+    "dex_volume_7d_usd": 8997566095.32,
+    "dex_volume_change_1d_pct": 18.49,
+    "stablecoins_usd": 13115055081.28,
     "stablecoin_breakdown": {
-      "USDC": 6729537820.04,
-      "USDT": 2232972558.51,
-      "USDGO": 931939238.49,
-      "USD1": 796322688.03,
-      "PYUSD": 738408972.54,
-      "USDG": 383831122.72,
-      "SOFID": 283098472.03,
-      "USDe": 240990315.89,
-      "USX": 201060752.78,
-      "OUSD": 135872874.6,
-      "CASH": 135066070.41,
-      "SQUSD": 77670152.26,
-      "MOVEUSD": 42911399.09,
-      "JUPUSD": 40389852.06,
-      "USDTB": 30257432.55,
-      "USDB": 29230523.36,
-      "USDPT": 20460281.09,
-      "HYUSD": 18957040.04,
+      "USDC": 6698670106.59,
+      "USDT": 2233017255.0,
+      "USDGO": 932115584.8,
+      "USD1": 773210313.4,
+      "PYUSD": 738847731.89,
+      "USDG": 383860003.56,
+      "SOFID": 283095201.47,
+      "USDe": 240985173.23,
+      "USX": 201103186.62,
+      "OUSD": 135984883.65,
+      "CASH": 135055624.72,
+      "SQUSD": 77648152.26,
+      "MOVEUSD": 42914550.98,
+      "JUPUSD": 40383958.44,
+      "USDTB": 30259100.56,
+      "USDB": 29231407.86,
+      "USDPT": 20457313.45,
+      "HYUSD": 18957050.5,
       "TAKO": 17734779.59,
       "M": 15470452.38,
-      "FDUSD": 8484484.72,
+      "FDUSD": 8485421.75,
       "LAVAUSD": 7554383.24,
-      "USDU": 7019176.25,
-      "apxUSD": 6434696.42,
-      "SBC": 5896676.56,
+      "USDU": 7019271.17,
+      "apxUSD": 6451621.99,
+      "SBC": 5911222.44,
       "PAI": 4223731.69,
-      "USDS": 4028045.49,
+      "USDS": 4028817.0,
       "YU": 3761087.66,
-      "eUSD": 3000654.98,
+      "eUSD": 2997973.6,
       "PUSD": 2895000.0,
       "USDV": 2034909.82,
-      "USDCV": 1987626.85,
-      "USDP": 1690700.37,
+      "USDCV": 1987326.68,
+      "USDP": 1690504.1,
       "USD+": 1681924.57,
-      "USDH": 1115361.43,
-      "AUSD": 935305.15,
-      "DUSD": 739053.6,
+      "USDH": 1115235.88,
+      "AUSD": 935187.48,
+      "DUSD": 739050.6,
       "sUSD": 657208.1,
-      "DAI": 509297.53,
-      "FRNT": 392590.26,
-      "FRXUSD": 350087.96,
-      "UXD": 297712.95,
+      "DAI": 509283.19,
+      "FRNT": 392292.86,
+      "FRXUSD": 350082.87,
+      "UXD": 297745.92,
       "IAUSD": 97012.12,
-      "GGUSD": 54702.13,
+      "GGUSD": 54705.91,
       "USDE": 49147.57,
       "USH": 38311.6,
-      "USDm": 28206.65,
-      "BUSD": 25127.55,
+      "USDm": 28180.71,
+      "BUSD": 25130.78,
       "AFRI": 13004.69,
       "GUSD": 12071.26,
       "HUSD": 10062.94,
@@ -184,16 +184,22 @@
       "BRS": 0.0
     },
     "prices": {
-      "SOL": 70.26374399999999,
-      "USDT": 0.9992,
-      "USDC": 0.999889448,
-      "JUP": 0.23620544,
-      "BONK": 2.0636736e-06,
-      "PYTH": 0.045733383999999995,
-      "timestamp": 1795888389
+      "SOL": 70.67705913,
+      "USDT": 0.99919,
+      "USDC": 0.9998944365,
+      "JUP": 0.23689914255,
+      "BONK": 2.07632721e-06,
+      "PYTH": 0.04561325175000001,
+      "timestamp": 1795907475
     }
   },
-  "alerts": [],
+  "alerts": [
+    {
+      "level": "WARN",
+      "metric": "TPS",
+      "message": "TPS 1086.68 below 1500"
+    }
+  ],
   "ecosystem_notes": [
     {
       "title": "Alpenglow (upcoming upgrade)",
