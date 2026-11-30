@@ -1,14 +1,14 @@
 # Solana Ecosystem Report (auto-updated)
 
-_Generated: 2026-11-29T21:03:50.780028+00:00 UTC — refreshed automatically; see `collector.py` and `history.jsonl`._
+_Generated: 2026-11-30T02:49:06.009449+00:00 UTC — refreshed automatically; see `collector.py` and `history.jsonl`._
 
 ## Network health
 
 - RPC health: `ok`
-- Slot: 475502679 | Block height: 475502679
-- Epoch: 1100 (70.06% complete)
-- TPS (recent sample): 2926.18
-- Slot time: 214.3 ms
+- Slot: 475599524 | Block height: 475599522
+- Epoch: 1100 (92.48% complete)
+- TPS (recent sample): 1774.6
+- Slot time: 213.5 ms
 
 ## Validators
 
@@ -29,15 +29,15 @@ Top validators by stake:
 
 ## Supply
 
-- Total: 638,407,119 SOL | Circulating: 592,485,365 SOL | Non-circulating: 45,921,754 SOL
+- Total: 638,407,019 SOL | Circulating: 592,485,264 SOL | Non-circulating: 45,921,755 SOL
 
 ## Market & ecosystem
 
-- SOL price: $71.3282 | implied market cap ≈ $42,260,940,071
-- Solana TVL (DeFiLlama): $4,631,996,277
-- DEX volume 24h: $806,618,364 (7d: $8,457,500,166, 24h change: -21.75%)
-- Stablecoins on Solana: $12,802,834,397
-  - USDC: $6,413,546,398, USDT: $2,232,637,334, USDGO: $932,135,549, USD1: $745,534,883, PYUSD: $733,963,325, USDG: $383,961,346
+- SOL price: $71.6670 | implied market cap ≈ $42,461,641,385
+- Solana TVL (DeFiLlama): $4,601,686,924
+- DEX volume 24h: $880,706,828 (7d: $7,841,799,037, 24h change: 9.19%)
+- Stablecoins on Solana: $12,791,827,176
+  - USDC: $6,411,001,305, USDT: $2,232,369,154, USDGO: $932,131,359, USD1: $739,770,732, PYUSD: $730,955,393, USDG: $383,975,088
 
 ## Alerts
 
@@ -52,8 +52,8 @@ Top validators by stake:
 
 | Run (UTC) | TPS | Slot time (ms) | SOL price ($) | TVL ($B) | DEX 24h ($M) |
 |-----------|-----|----------------|---------------|----------|---------------|
-| 2026-11-29T12:50 | 1648.5 | 214.3 | 70.378 | 4.54 | 857.92 |
 | 2026-11-29T21:03 | 2926.18 | 214.3 | 71.3282 | 4.63 | 806.62 |
+| 2026-11-30T02:49 | 1774.6 | 213.5 | 71.667 | 4.60 | 880.71 |
 
 ---
 _Sources: Solana JSON-RPC (public), DeFiLlama (TVL/DEX/stablecoins/prices). No API keys required._
