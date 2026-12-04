@@ -1,162 +1,162 @@
 {
-  "generated_at": "2026-12-03T18:57:15.614486+00:00",
+  "generated_at": "2026-12-04T09:51:22.481630+00:00",
   "network": {
     "health": "ok",
-    "slot": 477079589,
-    "block_height": 477079589,
+    "slot": 477329844,
+    "block_height": 477329844,
     "epoch": 1104,
-    "epoch_slot_index": 151590,
+    "epoch_slot_index": 401845,
     "epoch_slots_total": 432000,
-    "epoch_progress_pct": 35.09,
-    "tps": 2218.48,
-    "slot_time_ms": 215.8,
-    "active_validators": 638,
-    "delinquent_validators": 35,
-    "total_stake_sol": 421936761.2,
-    "delinquent_stake_sol": 648699.9,
-    "delinquent_stake_pct": 0.154,
+    "epoch_progress_pct": 93.02,
+    "tps": 1060.73,
+    "slot_time_ms": 217.4,
+    "active_validators": 639,
+    "delinquent_validators": 34,
+    "total_stake_sol": 422213032.4,
+    "delinquent_stake_sol": 372428.7,
+    "delinquent_stake_pct": 0.088,
     "top_validators": [
       {
         "node_pubkey": "HEL1USMZKAL2odpNBj2oCjffnFGaYwmbGmyewGv1e2TU",
         "vote_pubkey": "he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk",
         "stake_sol": 16786177.3,
         "commission_pct": 0,
-        "last_vote": 477079589
+        "last_vote": 477329844
       },
       {
         "node_pubkey": "Fd7btgySsrjuo25CJCj7oE7VPMyezDhnx7pZkj2v69Nk",
         "vote_pubkey": "CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1",
         "stake_sol": 16323681.3,
         "commission_pct": 7,
-        "last_vote": 477079589
+        "last_vote": 477329844
       },
       {
         "node_pubkey": "DRpbCBMxVnDK7maPM5tGv6MvB3v1sRMC86PZ8okm21hy",
         "vote_pubkey": "3N7s9zXMZ4QqvHQR15t5GNHyqc89KduzMP7423eWiD5g",
         "stake_sol": 11610276.1,
         "commission_pct": 0,
-        "last_vote": 477079588
+        "last_vote": 477329843
       },
       {
         "node_pubkey": "E1r4Psq84tHfQ6aPTvvDka4U3u8zPVD7gEUrH25RdxHL",
         "vote_pubkey": "8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD",
         "stake_sol": 10147348.9,
         "commission_pct": 0,
-        "last_vote": 477079589
+        "last_vote": 477329844
       },
       {
         "node_pubkey": "7jtWrBuj9k2E5RnoHGWSBosBwqwjZMvEnhe9qGLJdhT4",
         "vote_pubkey": "51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm",
         "stake_sol": 9942453.5,
         "commission_pct": 10,
-        "last_vote": 477079589
+        "last_vote": 477329844
       },
       {
         "node_pubkey": "JUPiTERkf97eKN222JwY7bkpWuJnwqKtT44fsbJfhkr",
         "vote_pubkey": "CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb",
         "stake_sol": 9623622.8,
         "commission_pct": 5,
-        "last_vote": 477079589
+        "last_vote": 477329844
       },
       {
         "node_pubkey": "C8Bey3LKVJHVqN6xPTeW8WJfUgFQAeGNBpT4Rp99JP1k",
         "vote_pubkey": "26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx",
         "stake_sol": 9125957.8,
         "commission_pct": 7,
-        "last_vote": 477079589
+        "last_vote": 477329844
       },
       {
         "node_pubkey": "EvnRmnMrd69kFdbLMxWkTn1icZ7DCceRhvmb2SJXqDo4",
         "vote_pubkey": "9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF",
         "stake_sol": 8081405.3,
         "commission_pct": 7,
-        "last_vote": 477079589
+        "last_vote": 477329844
       },
       {
         "node_pubkey": "Awes4Tr6TX8JDzEhCZY2QVNimT6iD1zWHzf1vNyGvpLM",
         "vote_pubkey": "DumiCKHVqoCQKD8roLApzR5Fit8qGV5fVQsJV9sTZk4a",
         "stake_sol": 6950320.4,
         "commission_pct": 0,
-        "last_vote": 477079589
+        "last_vote": 477329844
       },
       {
         "node_pubkey": "9eGrDohdNTAo61DRHyfMuqKWXqYnA3i254Wiszxe8FoY",
         "vote_pubkey": "CvSb7wdQAFpHuSpTYTJnX5SYH4hCfQ9VuGnqrKaKwycB",
         "stake_sol": 6745202.3,
         "commission_pct": 5,
-        "last_vote": 477079589
+        "last_vote": 477329844
       }
     ],
     "supply": {
-      "total_sol": 638650031.57,
-      "circulating_sol": 592946057.12,
-      "non_circulating_sol": 45703974.45
+      "total_sol": 638649764.87,
+      "circulating_sol": 592947290.11,
+      "non_circulating_sol": 45702474.76
     }
   },
   "market": {
-    "tvl_usd": 4442665559.68,
-    "dex_volume_24h_usd": 1163798939.96,
-    "dex_volume_7d_usd": 7379941855.53,
-    "dex_volume_change_1d_pct": -11.46,
-    "stablecoins_usd": 12248409941.02,
+    "tvl_usd": 4400349802.43,
+    "dex_volume_24h_usd": 1887547923.67,
+    "dex_volume_7d_usd": 7853045563.03,
+    "dex_volume_change_1d_pct": 62.19,
+    "stablecoins_usd": 11863323392.96,
     "stablecoin_breakdown": {
-      "USDC": 5936748256.33,
-      "USDT": 1992511966.6,
-      "USDGO": 960048491.73,
-      "PYUSD": 714481015.66,
-      "USD1": 639829649.09,
-      "USDG": 360833193.57,
-      "SOFID": 300667608.67,
-      "USDe": 268716047.9,
-      "USX": 187520359.18,
-      "M": 149513762.53,
-      "OUSD": 149082849.55,
-      "CASH": 135176313.77,
-      "USD.infra": 87295305.43,
-      "SQUSD": 77492020.34,
-      "JUPUSD": 36463999.81,
-      "USDB": 30742021.74,
-      "USDTB": 30253099.42,
-      "CFUSD": 26280548.26,
+      "USDC": 5681936880.59,
+      "USDT": 1911455869.97,
+      "USDGO": 959900944.76,
+      "PYUSD": 711774255.83,
+      "USD1": 599887113.43,
+      "USDG": 353924348.53,
+      "SOFID": 303202010.62,
+      "USDe": 268494968.45,
+      "USX": 187450380.69,
+      "M": 149122186.33,
+      "OUSD": 146604070.52,
+      "CASH": 135080799.6,
+      "USD.infra": 86906330.81,
+      "SQUSD": 78492020.34,
+      "JUPUSD": 36435815.64,
+      "USDB": 30374480.84,
+      "USDTB": 30262231.84,
+      "CFUSD": 26210263.03,
       "XO": 20959340.32,
-      "USDPT": 19681601.52,
-      "HYUSD": 18184144.7,
+      "USDPT": 19954731.34,
+      "HYUSD": 18109177.57,
       "TAKO": 17788441.21,
-      "SBC": 15992563.65,
-      "MOVEUSD": 11013565.8,
-      "FDUSD": 8472439.64,
-      "LAVAUSD": 6933010.96,
-      "USDU": 6815724.8,
-      "apxUSD": 6292776.09,
+      "SBC": 15931205.59,
+      "MOVEUSD": 11486576.62,
+      "FDUSD": 8455389.43,
+      "LAVAUSD": 7263904.85,
+      "USDU": 6810651.54,
+      "apxUSD": 6405461.29,
       "PAI": 4223731.58,
       "YU": 3761087.66,
-      "USDS": 3739995.3,
-      "eUSD": 3032587.21,
+      "USDS": 3748617.67,
+      "eUSD": 3040666.26,
       "PUSD": 2895000.0,
-      "USDV": 2808264.86,
-      "USDCV": 1987012.93,
-      "USDP": 1690236.16,
-      "USD+": 1682455.59,
-      "wM": 1394123.79,
-      "USDH": 1114301.4,
-      "AUSD": 934942.95,
-      "DUSD": 736339.88,
-      "sUSD": 730737.03,
-      "DAI": 509393.89,
-      "FRNT": 391864.9,
-      "FRXUSD": 350052.13,
-      "UXD": 297645.29,
+      "USDV": 2808826.86,
+      "USDCV": 1986673.9,
+      "USDP": 1689051.22,
+      "USD+": 1682615.51,
+      "wM": 1402517.72,
+      "USDH": 1113154.22,
+      "AUSD": 934776.98,
+      "DUSD": 738025.24,
+      "sUSD": 729350.04,
+      "DAI": 509243.36,
+      "FRNT": 392678.94,
+      "FRXUSD": 350155.89,
+      "UXD": 297528.03,
       "IAUSD": 96984.12,
-      "GGUSD": 54705.55,
+      "GGUSD": 54715.58,
       "USDE": 49147.57,
       "USH": 38305.25,
-      "USDm": 28234.55,
-      "BUSD": 25117.99,
+      "USDm": 28019.04,
+      "BUSD": 25113.6,
       "AFRI": 17979.69,
       "GUSD": 13172.37,
       "HUSD": 10062.94,
       "CUSD": 3247.69,
-      "USDK": 2817.88,
+      "USDK": 2817.85,
       "USDZ": 201.0,
       "ZUSD": 70.0,
       "USDeAD": 2.26,
@@ -188,20 +188,30 @@
       "BRS": 0.0
     },
     "prices": {
-      "SOL": 67.148,
-      "USDT": 0.99868,
-      "USDC": 0.9998184456,
-      "JUP": 0.22416,
-      "BONK": 2.0292771200000002e-06,
-      "PYTH": 0.0449097402,
-      "timestamp": 1796324222
+      "SOL": 66.57,
+      "USDT": 0.99845,
+      "USDC": 0.9996980903999998,
+      "JUP": 0.22774872599999998,
+      "BONK": 1.995052580702858e-06,
+      "PYTH": 0.04464,
+      "timestamp": 1796377876
     }
   },
   "alerts": [
     {
       "level": "WARN",
+      "metric": "TPS",
+      "message": "TPS 1060.73 below 1500"
+    },
+    {
+      "level": "WARN",
+      "metric": "TPS trend",
+      "message": "TPS dropped 46.88% vs previous run"
+    },
+    {
+      "level": "WARN",
       "metric": "SOL price",
-      "message": "SOL down 8.17% vs previous run"
+      "message": "SOL down 7.77% vs previous run"
     }
   ],
   "ecosystem_notes": [
