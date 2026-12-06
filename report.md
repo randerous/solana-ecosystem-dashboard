@@ -1,14 +1,14 @@
 # Solana Ecosystem Report (auto-updated)
 
-_Generated: 2026-12-06T17:20:29.528344+00:00 UTC — refreshed automatically; see `collector.py` and `history.jsonl`._
+_Generated: 2026-12-06T23:30:04.107279+00:00 UTC — refreshed automatically; see `collector.py` and `history.jsonl`._
 
 ## Network health
 
 - RPC health: `ok`
-- Slot: 478263641 | Block height: 478263640
-- Epoch: 1107 (9.18% complete)
-- TPS (recent sample): 2284.57
-- Slot time: 215.1 ms
+- Slot: 478367583 | Block height: 478367583
+- Epoch: 1107 (33.24% complete)
+- TPS (recent sample): 2178.12
+- Slot time: 212.8 ms
 
 ## Validators
 
@@ -29,15 +29,15 @@ Top validators by stake:
 
 ## Supply
 
-- Total: 638,831,641 SOL | Circulating: 593,111,881 SOL | Non-circulating: 45,719,760 SOL
+- Total: 638,831,525 SOL | Circulating: 593,111,763 SOL | Non-circulating: 45,719,762 SOL
 
 ## Market & ecosystem
 
-- SOL price: $61.9607 | implied market cap ≈ $36,749,628,524
-- Solana TVL (DeFiLlama): $4,137,868,671
+- SOL price: $61.0610 | implied market cap ≈ $36,215,997,359
+- Solana TVL (DeFiLlama): $4,180,533,578
 - DEX volume 24h: $2,229,386,375 (7d: $11,790,976,916, 24h change: -5.4%)
-- Stablecoins on Solana: $12,181,425,651
-  - USDC: $6,051,067,166, USDT: $1,803,291,853, USDGO: $956,068,291, PYUSD: $727,306,603, USD1: $571,230,321, USDG: $362,865,605
+- Stablecoins on Solana: $12,284,028,533
+  - USDC: $6,131,948,507, USDT: $1,803,283,024, USDGO: $956,014,736, PYUSD: $757,394,698, USD1: $571,153,176, USDG: $362,592,732
 
 ## Alerts
 
@@ -52,8 +52,8 @@ Top validators by stake:
 
 | Run (UTC) | TPS | Slot time (ms) | SOL price ($) | TVL ($B) | DEX 24h ($M) |
 |-----------|-----|----------------|---------------|----------|---------------|
-| 2026-12-06T08:25 | 1177.23 | 215.1 | 59.0162 | 4.04 | 2261.41 |
 | 2026-12-06T17:20 | 2284.57 | 215.1 | 61.9607 | 4.14 | 2229.39 |
+| 2026-12-06T23:30 | 2178.12 | 212.8 | 61.061 | 4.18 | 2229.39 |
 
 ---
 _Sources: Solana JSON-RPC (public), DeFiLlama (TVL/DEX/stablecoins/prices). No API keys required._
