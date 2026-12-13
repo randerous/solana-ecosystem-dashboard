@@ -1,19 +1,19 @@
 # Solana Ecosystem Report (auto-updated)
 
-_Generated: 2026-12-13T08:02:01.100272+00:00 UTC — refreshed automatically; see `collector.py` and `history.jsonl`._
+_Generated: 2026-12-13T23:57:33.695604+00:00 UTC — refreshed automatically; see `collector.py` and `history.jsonl`._
 
 ## Network health
 
 - RPC health: `ok`
-- Slot: 480933359 | Block height: 458940510
-- Epoch: 1113 (27.17% complete)
-- TPS (recent sample): 1144.3
-- Slot time: 210.5 ms
+- Slot: 481200307 | Block height: 459207339
+- Epoch: 1113 (88.96% complete)
+- TPS (recent sample): 1330.28
+- Slot time: 215.8 ms
 
 ## Validators
 
-- Active: 636 | Delinquent: 46
-- Total active stake: 414031290.7 SOL | Delinquent stake: 0.145%
+- Active: 638 | Delinquent: 44
+- Total active stake: 414256622.5 SOL | Delinquent stake: 0.091%
 
 Top validators by stake:
 | # | Node pubkey | Stake (SOL) | Commission (%) |
@@ -29,20 +29,19 @@ Top validators by stake:
 
 ## Supply
 
-- Total: 639,194,710 SOL | Circulating: 594,327,004 SOL | Non-circulating: 44,867,705 SOL
+- Total: 639,194,482 SOL | Circulating: 594,326,775 SOL | Non-circulating: 44,867,708 SOL
 
 ## Market & ecosystem
 
-- SOL price: $58.1200 | implied market cap ≈ $34,542,285,495
-- Solana TVL (DeFiLlama): $4,058,886,954
-- DEX volume 24h: $888,286,320 (7d: $7,577,841,108, 24h change: -19.81%)
-- Stablecoins on Solana: $13,220,354,858
-  - USDC: $6,374,295,703, USDT: $2,138,576,280, USDGO: $1,127,530,114, PYUSD: $683,444,868, SOFID: $612,315,141, USD1: $534,942,431
+- SOL price: $57.4909 | implied market cap ≈ $34,168,369,041
+- Solana TVL (DeFiLlama): $4,042,627,236
+- DEX volume 24h: $684,138,301 (7d: $7,891,226,323, 24h change: -38.24%)
+- Stablecoins on Solana: $13,237,937,552
+  - USDC: $6,401,199,397, USDT: $2,138,405,086, USDGO: $1,127,380,991, PYUSD: $672,495,714, SOFID: $614,419,610, USD1: $534,896,932
 
 ## Alerts
 
-- **[WARN]** TPS: TPS 1144.3 below 1500
-- **[WARN]** TPS trend: TPS dropped 24.8% vs previous run
+- **[WARN]** TPS: TPS 1330.28 below 1500
 
 ## Ecosystem context (curated, refreshed periodically)
 
@@ -53,8 +52,8 @@ Top validators by stake:
 
 | Run (UTC) | TPS | Slot time (ms) | SOL price ($) | TVL ($B) | DEX 24h ($M) |
 |-----------|-----|----------------|---------------|----------|---------------|
-| 2026-12-12T19:23 | 1509.18 | 217.4 | 57.5104 | 4.04 | 1107.68 |
 | 2026-12-13T08:02 | 1144.3 | 210.5 | 58.12 | 4.06 | 888.29 |
+| 2026-12-13T23:57 | 1330.28 | 215.8 | 57.4909 | 4.04 | 684.14 |
 
 ---
 _Sources: Solana JSON-RPC (public), DeFiLlama (TVL/DEX/stablecoins/prices). No API keys required._

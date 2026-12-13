@@ -1,163 +1,163 @@
 {
-  "generated_at": "2026-12-13T08:02:01.100272+00:00",
+  "generated_at": "2026-12-13T23:57:33.695604+00:00",
   "network": {
     "health": "ok",
-    "slot": 480933359,
-    "block_height": 458940510,
+    "slot": 481200307,
+    "block_height": 459207339,
     "epoch": 1113,
-    "epoch_slot_index": 117362,
+    "epoch_slot_index": 384308,
     "epoch_slots_total": 432000,
-    "epoch_progress_pct": 27.17,
-    "tps": 1144.3,
-    "slot_time_ms": 210.5,
-    "active_validators": 636,
-    "delinquent_validators": 46,
-    "total_stake_sol": 414031290.7,
-    "delinquent_stake_sol": 601537.4,
-    "delinquent_stake_pct": 0.145,
+    "epoch_progress_pct": 88.96,
+    "tps": 1330.28,
+    "slot_time_ms": 215.8,
+    "active_validators": 638,
+    "delinquent_validators": 44,
+    "total_stake_sol": 414256622.5,
+    "delinquent_stake_sol": 376205.5,
+    "delinquent_stake_pct": 0.091,
     "top_validators": [
       {
         "node_pubkey": "HEL1USMZKAL2odpNBj2oCjffnFGaYwmbGmyewGv1e2TU",
         "vote_pubkey": "he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk",
         "stake_sol": 16370082.6,
         "commission_pct": 0,
-        "last_vote": 480933361
+        "last_vote": 481200307
       },
       {
         "node_pubkey": "AgasPtDaFpC1b9Zuj2xG5CzppnnySEE6F59Yk9KszXzZ",
         "vote_pubkey": "CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1",
         "stake_sol": 16344582.4,
         "commission_pct": 7,
-        "last_vote": 480933361
+        "last_vote": 481200307
       },
       {
         "node_pubkey": "DRpbCBMxVnDK7maPM5tGv6MvB3v1sRMC86PZ8okm21hy",
         "vote_pubkey": "3N7s9zXMZ4QqvHQR15t5GNHyqc89KduzMP7423eWiD5g",
         "stake_sol": 11392761.9,
         "commission_pct": 0,
-        "last_vote": 480933361
+        "last_vote": 481200307
       },
       {
         "node_pubkey": "7jtWrBuj9k2E5RnoHGWSBosBwqwjZMvEnhe9qGLJdhT4",
         "vote_pubkey": "51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm",
         "stake_sol": 10265394.1,
         "commission_pct": 10,
-        "last_vote": 480933361
+        "last_vote": 481200307
       },
       {
         "node_pubkey": "E1r4Psq84tHfQ6aPTvvDka4U3u8zPVD7gEUrH25RdxHL",
         "vote_pubkey": "8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD",
         "stake_sol": 9970398.8,
         "commission_pct": 0,
-        "last_vote": 480933361
+        "last_vote": 481200307
       },
       {
         "node_pubkey": "E8fRwe9kbkZLYVMq218BAD5fuTqQQe2ukr97cDSwbNTE",
         "vote_pubkey": "26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx",
         "stake_sol": 8975460.3,
         "commission_pct": 7,
-        "last_vote": 480933361
+        "last_vote": 481200307
       },
       {
         "node_pubkey": "JUPiTERkf97eKN222JwY7bkpWuJnwqKtT44fsbJfhkr",
         "vote_pubkey": "CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb",
         "stake_sol": 8932296.9,
         "commission_pct": 5,
-        "last_vote": 480933361
+        "last_vote": 481200307
       },
       {
         "node_pubkey": "EvnRmnMrd69kFdbLMxWkTn1icZ7DCceRhvmb2SJXqDo4",
         "vote_pubkey": "9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF",
         "stake_sol": 7971463.1,
         "commission_pct": 7,
-        "last_vote": 480933361
+        "last_vote": 481200307
       },
       {
         "node_pubkey": "Awes4Tr6TX8JDzEhCZY2QVNimT6iD1zWHzf1vNyGvpLM",
         "vote_pubkey": "DumiCKHVqoCQKD8roLApzR5Fit8qGV5fVQsJV9sTZk4a",
         "stake_sol": 6910640.8,
         "commission_pct": 0,
-        "last_vote": 480933361
+        "last_vote": 481200307
       },
       {
         "node_pubkey": "5pPRHniefFjkiaArbGX3Y8NUysJmQ9tMZg3FrFGwHzSm",
         "vote_pubkey": "DdCNGDpP7qMgoAy6paFzhhak2EeyCZcgjH7ak5u5v28m",
         "stake_sol": 6470767.9,
         "commission_pct": 5,
-        "last_vote": 480933361
+        "last_vote": 481200307
       }
     ],
     "supply": {
-      "total_sol": 639194709.87,
-      "circulating_sol": 594327004.38,
-      "non_circulating_sol": 44867705.49
+      "total_sol": 639194482.25,
+      "circulating_sol": 594326774.59,
+      "non_circulating_sol": 44867707.66
     }
   },
   "market": {
-    "tvl_usd": 4058886954.39,
-    "dex_volume_24h_usd": 888286320.38,
-    "dex_volume_7d_usd": 7577841107.59,
-    "dex_volume_change_1d_pct": -19.81,
-    "stablecoins_usd": 13220354858.37,
+    "tvl_usd": 4042627235.71,
+    "dex_volume_24h_usd": 684138301.38,
+    "dex_volume_7d_usd": 7891226322.91,
+    "dex_volume_change_1d_pct": -38.24,
+    "stablecoins_usd": 13237937551.86,
     "stablecoin_breakdown": {
-      "USDC": 6374295703.27,
-      "USDT": 2138576279.84,
-      "USDGO": 1127530114.29,
-      "PYUSD": 683444868.41,
-      "SOFID": 612315141.23,
-      "USD1": 534942430.98,
-      "USDG": 325419735.95,
-      "USDe": 268149582.19,
-      "OUSD": 208392954.6,
-      "USX": 185426961.11,
-      "M": 148406237.7,
-      "CASH": 135434548.87,
-      "SQUSD": 87020892.39,
-      "USD.infra": 85355149.76,
+      "USDC": 6401199396.93,
+      "USDT": 2138405085.87,
+      "USDGO": 1127380991.22,
+      "PYUSD": 672495714.16,
+      "SOFID": 614419609.67,
+      "USD1": 534896932.46,
+      "USDG": 324863335.33,
+      "USDe": 268212429.58,
+      "OUSD": 208230067.72,
+      "USX": 185423134.04,
+      "M": 148414323.36,
+      "CASH": 136471844.81,
+      "SQUSD": 87718392.39,
+      "USD.infra": 85356484.05,
       "CFUSD": 52246175.97,
-      "JUPUSD": 39073383.88,
-      "USDB": 31335214.21,
-      "USDTB": 30263415.03,
+      "JUPUSD": 37991876.86,
+      "USDB": 31389962.62,
+      "USDTB": 30260578.19,
       "XO": 22490929.4,
-      "USDPT": 19724536.09,
+      "USDPT": 19682897.95,
       "TAKO": 17788441.21,
-      "MOVEUSD": 15305961.18,
-      "FDUSD": 8503995.85,
-      "LAVAUSD": 8430534.34,
-      "USDU": 6724333.46,
-      "apxUSD": 6283656.87,
-      "SBC": 5902575.53,
-      "HYUSD": 5788749.68,
+      "MOVEUSD": 15312939.09,
+      "LAVAUSD": 8559276.66,
+      "FDUSD": 8503315.11,
+      "USDU": 6736287.45,
+      "apxUSD": 6348169.92,
+      "SBC": 5835556.46,
+      "HYUSD": 5519409.29,
       "PAI": 4223731.54,
       "USDV": 4082993.05,
       "YU": 3761087.66,
-      "USDS": 3473989.33,
-      "eUSD": 2998501.02,
-      "USDKY": 2921044.24,
+      "USDS": 3417519.12,
+      "eUSD": 2998268.59,
+      "USDKY": 2921177.49,
       "PUSD": 2895000.0,
-      "USDCV": 1987504.26,
-      "USDP": 1689082.86,
-      "USD+": 1414071.01,
-      "wM": 1111582.57,
-      "USDH": 1110413.75,
-      "AUSD": 935417.22,
-      "sUSD": 654265.47,
-      "DUSD": 651685.83,
-      "DAI": 495995.45,
-      "FRNT": 392523.14,
-      "FRXUSD": 349998.56,
-      "UXD": 297595.36,
-      "IAUSD": 93644.62,
-      "GGUSD": 54012.27,
+      "USDCV": 1987262.63,
+      "USDP": 1689021.26,
+      "USD+": 1415005.37,
+      "USDH": 1111358.85,
+      "wM": 1106278.96,
+      "AUSD": 935146.38,
+      "sUSD": 726687.21,
+      "DUSD": 641881.39,
+      "DAI": 496043.71,
+      "FRNT": 392553.89,
+      "FRXUSD": 350097.92,
+      "UXD": 297573.0,
+      "IAUSD": 93134.62,
+      "GGUSD": 53998.49,
       "USDE": 49147.57,
       "USH": 38305.06,
-      "USDm": 28142.4,
-      "BUSD": 25131.09,
+      "USDm": 28177.17,
+      "BUSD": 25053.4,
       "AFRI": 17979.69,
       "GUSD": 13171.37,
       "HUSD": 10062.94,
       "CUSD": 3178.27,
-      "USDK": 2817.89,
+      "USDK": 2817.9,
       "USDZ": 201.0,
       "ZUSD": 70.0,
       "trUSD": 6.13,
@@ -190,25 +190,20 @@
       "BRS": 0.0
     },
     "prices": {
-      "SOL": 58.12,
-      "USDT": 0.9994,
-      "USDC": 0.9998747203499999,
-      "JUP": 0.208268003975,
-      "BONK": 1.90486593e-06,
-      "PYTH": 0.042,
-      "timestamp": 1797148908
+      "SOL": 57.4908796,
+      "USDT": 0.99932,
+      "USDC": 0.9998696260000001,
+      "JUP": 0.201163116,
+      "BONK": 1.87e-06,
+      "PYTH": 0.0412819092,
+      "timestamp": 1797206246
     }
   },
   "alerts": [
     {
       "level": "WARN",
       "metric": "TPS",
-      "message": "TPS 1144.3 below 1500"
-    },
-    {
-      "level": "WARN",
-      "metric": "TPS trend",
-      "message": "TPS dropped 24.8% vs previous run"
+      "message": "TPS 1330.28 below 1500"
     }
   ],
   "ecosystem_notes": [
