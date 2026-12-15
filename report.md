@@ -1,47 +1,47 @@
 # Solana Ecosystem Report (auto-updated)
 
-_Generated: 2026-12-14T12:35:33.551141+00:00 UTC — refreshed automatically; see `collector.py` and `history.jsonl`._
+_Generated: 2026-12-15T10:27:57.927532+00:00 UTC — refreshed automatically; see `collector.py` and `history.jsonl`._
 
 ## Network health
 
 - RPC health: `ok`
-- Slot: 481411165 | Block height: 459414815
-- Epoch: 1114 (37.77% complete)
-- TPS (recent sample): 1426.25
-- Slot time: 214.3 ms
+- Slot: 481774088 | Block height: 459776862
+- Epoch: 1115 (21.78% complete)
+- TPS (recent sample): 1575.13
+- Slot time: 216.6 ms
 
 ## Validators
 
 - Active: 635 | Delinquent: 47
-- Total active stake: 413572323.6 SOL | Delinquent stake: 0.246%
+- Total active stake: 413947525.3 SOL | Delinquent stake: 0.223%
 
 Top validators by stake:
 | # | Node pubkey | Stake (SOL) | Commission (%) |
 |---|-------------|-------------|----------------|
-| 1 | `HEL1USMZKAL2odpN…` | 16457490.1 | 0 |
-| 2 | `AgasPtDaFpC1b9Zu…` | 16351296.6 | 7 |
-| 3 | `DRpbCBMxVnDK7maP…` | 11114373.7 | 0 |
-| 4 | `7jtWrBuj9k2E5Rno…` | 10289150.4 | 10 |
-| 5 | `E1r4Psq84tHfQ6aP…` | 9972248.2 | 0 |
-| 6 | `E8fRwe9kbkZLYVMq…` | 8979716.5 | 7 |
-| 7 | `JUPiTERkf97eKN22…` | 8868351.7 | 5 |
-| 8 | `EvnRmnMrd69kFdbL…` | 8055888.7 | 7 |
+| 1 | `AgasPtDaFpC1b9Zu…` | 16495181.5 | 7 |
+| 2 | `HEL1USMZKAL2odpN…` | 16378457.3 | 0 |
+| 3 | `DRpbCBMxVnDK7maP…` | 11161810.8 | 0 |
+| 4 | `7jtWrBuj9k2E5Rno…` | 10337340.5 | 10 |
+| 5 | `E1r4Psq84tHfQ6aP…` | 9973180.9 | 0 |
+| 6 | `E8fRwe9kbkZLYVMq…` | 9154687.3 | 7 |
+| 7 | `JUPiTERkf97eKN22…` | 8879307.3 | 5 |
+| 8 | `EvnRmnMrd69kFdbL…` | 8071577.0 | 7 |
 
 ## Supply
 
-- Total: 639,255,182 SOL | Circulating: 594,382,000 SOL | Non-circulating: 44,873,182 SOL
+- Total: 639,314,860 SOL | Circulating: 595,541,567 SOL | Non-circulating: 43,773,293 SOL
 
 ## Market & ecosystem
 
-- SOL price: $57.1600 | implied market cap ≈ $33,974,875,139
-- Solana TVL (DeFiLlama): $4,018,621,422
-- DEX volume 24h: $663,931,112 (7d: $7,353,867,720, 24h change: -2.95%)
-- Stablecoins on Solana: $13,242,828,041
-  - USDC: $6,389,148,244, USDT: $2,138,362,287, USDGO: $1,137,238,777, PYUSD: $672,067,564, SOFID: $614,267,905, USD1: $532,990,541
+- SOL price: $55.5500 | implied market cap ≈ $33,082,334,033
+- Solana TVL (DeFiLlama): $3,907,922,464
+- DEX volume 24h: $822,909,454 (7d: $6,438,519,712, 24h change: 23.95%)
+- Stablecoins on Solana: $12,997,653,093
+  - USDC: $6,154,983,411, USDT: $2,137,998,500, USDGO: $1,147,467,732, PYUSD: $669,882,664, SOFID: $609,274,952, USD1: $522,812,798
 
 ## Alerts
 
-- **[WARN]** TPS: TPS 1426.25 below 1500
+- No anomalies detected.
 
 ## Ecosystem context (curated, refreshed periodically)
 
@@ -52,8 +52,8 @@ Top validators by stake:
 
 | Run (UTC) | TPS | Slot time (ms) | SOL price ($) | TVL ($B) | DEX 24h ($M) |
 |-----------|-----|----------------|---------------|----------|---------------|
-| 2026-12-13T23:57 | 1330.28 | 215.8 | 57.4909 | 4.04 | 684.14 |
 | 2026-12-14T12:35 | 1426.25 | 214.3 | 57.16 | 4.02 | 663.93 |
+| 2026-12-15T10:27 | 1575.13 | 216.6 | 55.55 | 3.91 | 822.91 |
 
 ---
 _Sources: Solana JSON-RPC (public), DeFiLlama (TVL/DEX/stablecoins/prices). No API keys required._
