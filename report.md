@@ -1,14 +1,14 @@
 # Solana Ecosystem Report (auto-updated)
 
-_Generated: 2026-12-17T15:55:57.130836+00:00 UTC — refreshed automatically; see `collector.py` and `history.jsonl`._
+_Generated: 2026-12-17T20:14:05.674025+00:00 UTC — refreshed automatically; see `collector.py` and `history.jsonl`._
 
 ## Network health
 
 - RPC health: `ok`
-- Slot: 482663538 | Block height: 460665492
-- Epoch: 1117 (27.67% complete)
-- TPS (recent sample): 2705.77
-- Slot time: 217.4 ms
+- Slot: 482735482 | Block height: 460737315
+- Epoch: 1117 (44.32% complete)
+- TPS (recent sample): 1866.55
+- Slot time: 215.1 ms
 
 ## Validators
 
@@ -29,15 +29,15 @@ Top validators by stake:
 
 ## Supply
 
-- Total: 639,435,457 SOL | Circulating: 595,652,532 SOL | Non-circulating: 43,782,925 SOL
+- Total: 639,435,321 SOL | Circulating: 595,652,395 SOL | Non-circulating: 43,782,926 SOL
 
 ## Market & ecosystem
 
-- SOL price: $57.0532 | implied market cap ≈ $33,983,868,456
-- Solana TVL (DeFiLlama): $4,008,567,175
+- SOL price: $57.8400 | implied market cap ≈ $34,452,534,512
+- Solana TVL (DeFiLlama): $4,032,096,326
 - DEX volume 24h: $1,135,754,119 (7d: $6,737,481,642, 24h change: 6.26%)
-- Stablecoins on Solana: $13,011,403,188
-  - USDC: $6,196,074,807, USDT: $2,087,561,826, USDGO: $1,213,320,646, PYUSD: $667,540,780, SOFID: $605,632,296, USD1: $499,393,481
+- Stablecoins on Solana: $12,952,621,600
+  - USDC: $6,175,528,344, USDT: $2,087,854,416, USDGO: $1,213,310,271, PYUSD: $667,548,899, SOFID: $607,705,637, USD1: $494,326,870
 
 ## Alerts
 
@@ -52,8 +52,8 @@ Top validators by stake:
 
 | Run (UTC) | TPS | Slot time (ms) | SOL price ($) | TVL ($B) | DEX 24h ($M) |
 |-----------|-----|----------------|---------------|----------|---------------|
-| 2026-12-17T09:12 | 1094.67 | 215.8 | 56.243 | 3.95 | 1110.21 |
 | 2026-12-17T15:55 | 2705.77 | 217.4 | 57.0532 | 4.01 | 1135.75 |
+| 2026-12-17T20:14 | 1866.55 | 215.1 | 57.84 | 4.03 | 1135.75 |
 
 ---
 _Sources: Solana JSON-RPC (public), DeFiLlama (TVL/DEX/stablecoins/prices). No API keys required._
