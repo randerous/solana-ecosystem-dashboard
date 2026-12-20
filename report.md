@@ -1,19 +1,19 @@
 # Solana Ecosystem Report (auto-updated)
 
-_Generated: 2026-12-20T07:26:46.415142+00:00 UTC — refreshed automatically; see `collector.py` and `history.jsonl`._
+_Generated: 2026-12-20T13:37:57.421597+00:00 UTC — refreshed automatically; see `collector.py` and `history.jsonl`._
 
 ## Network health
 
 - RPC health: `ok`
-- Slot: 483717721 | Block height: 461719338
-- Epoch: 1119 (71.7% complete)
-- TPS (recent sample): 1030.13
-- Slot time: 215.1 ms
+- Slot: 483820771 | Block height: 461822380
+- Epoch: 1119 (95.55% complete)
+- TPS (recent sample): 1468.2
+- Slot time: 219.0 ms
 
 ## Validators
 
-- Active: 637 | Delinquent: 48
-- Total active stake: 413242687.0 SOL | Delinquent stake: 0.099%
+- Active: 636 | Delinquent: 49
+- Total active stake: 413157624.4 SOL | Delinquent stake: 0.12%
 
 Top validators by stake:
 | # | Node pubkey | Stake (SOL) | Commission (%) |
@@ -29,20 +29,20 @@ Top validators by stake:
 
 ## Supply
 
-- Total: 639,555,970 SOL | Circulating: 595,858,204 SOL | Non-circulating: 43,697,766 SOL
+- Total: 639,555,904 SOL | Circulating: 595,858,138 SOL | Non-circulating: 43,697,766 SOL
 
 ## Market & ecosystem
 
-- SOL price: $59.5124 | implied market cap ≈ $35,460,923,165
-- Solana TVL (DeFiLlama): $4,076,056,388
-- DEX volume 24h: $915,496,951 (7d: $6,410,878,046, 24h change: -9.76%)
-- Stablecoins on Solana: $12,660,589,917
-  - USDC: $5,989,924,142, USDT: $1,958,355,477, USDGO: $1,214,622,896, PYUSD: $695,901,878, SOFID: $611,528,151, USD1: $483,622,895
+- SOL price: $61.1992 | implied market cap ≈ $36,466,018,995
+- Solana TVL (DeFiLlama): $4,084,675,300
+- DEX volume 24h: $855,186,005 (7d: $6,828,711,526, 24h change: -15.71%)
+- Stablecoins on Solana: $12,657,473,343
+  - USDC: $5,982,416,599, USDT: $1,958,335,878, USDGO: $1,214,721,065, PYUSD: $696,075,203, SOFID: $614,736,429, USD1: $483,659,184
 
 ## Alerts
 
-- **[WARN]** TPS: TPS 1030.13 below 1500
-- **[WARN]** TPS trend: TPS dropped 29.52% vs previous run
+- **[WARN]** TPS: TPS 1468.2 below 1500
+- **[INFO]** Epoch boundary: Epoch 1119 at 95.55% — boundary soon
 
 ## Ecosystem context (curated, refreshed periodically)
 
@@ -53,8 +53,8 @@ Top validators by stake:
 
 | Run (UTC) | TPS | Slot time (ms) | SOL price ($) | TVL ($B) | DEX 24h ($M) |
 |-----------|-----|----------------|---------------|----------|---------------|
-| 2026-12-20T01:35 | 1333.5 | 219.8 | 60.0758 | 4.09 | 915.53 |
 | 2026-12-20T07:26 | 1030.13 | 215.1 | 59.5124 | 4.08 | 915.50 |
+| 2026-12-20T13:37 | 1468.2 | 219.0 | 61.1992 | 4.08 | 855.19 |
 
 ---
 _Sources: Solana JSON-RPC (public), DeFiLlama (TVL/DEX/stablecoins/prices). No API keys required._
