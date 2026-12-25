@@ -1,19 +1,19 @@
 # Solana Ecosystem Report (auto-updated)
 
-_Generated: 2026-12-25T16:57:52.102162+00:00 UTC — refreshed automatically; see `collector.py` and `history.jsonl`._
+_Generated: 2026-12-25T21:49:50.304830+00:00 UTC — refreshed automatically; see `collector.py` and `history.jsonl`._
 
 ## Network health
 
 - RPC health: `ok`
-- Slot: 485871970 | Block height: 463872219
-- Epoch: 1124 (70.36% complete)
-- TPS (recent sample): 1769.55
-- Slot time: 219.8 ms
+- Slot: 485952945 | Block height: 463953098
+- Epoch: 1124 (89.11% complete)
+- TPS (recent sample): 1747.73
+- Slot time: 214.3 ms
 
 ## Validators
 
-- Active: 641 | Delinquent: 49
-- Total active stake: 416292501.4 SOL | Delinquent stake: 0.075%
+- Active: 637 | Delinquent: 53
+- Total active stake: 416292444.0 SOL | Delinquent stake: 0.075%
 
 Top validators by stake:
 | # | Node pubkey | Stake (SOL) | Commission (%) |
@@ -29,15 +29,15 @@ Top validators by stake:
 
 ## Supply
 
-- Total: 639,857,543 SOL | Circulating: 596,582,220 SOL | Non-circulating: 43,275,324 SOL
+- Total: 639,857,456 SOL | Circulating: 596,582,132 SOL | Non-circulating: 43,275,324 SOL
 
 ## Market & ecosystem
 
-- SOL price: $60.9650 | implied market cap ≈ $36,370,635,016
-- Solana TVL (DeFiLlama): $4,126,948,008
+- SOL price: $61.2968 | implied market cap ≈ $36,568,548,988
+- Solana TVL (DeFiLlama): $4,109,863,064
 - DEX volume 24h: $1,415,097,489 (7d: $7,793,736,115, 24h change: 13.75%)
-- Stablecoins on Solana: $12,598,366,320
-  - USDC: $5,968,402,512, USDT: $1,839,000,337, USDGO: $1,244,845,254, PYUSD: $704,424,183, SOFID: $643,840,355, USD1: $484,148,705
+- Stablecoins on Solana: $12,591,924,422
+  - USDC: $5,963,102,868, USDT: $1,838,632,353, USDGO: $1,244,582,770, PYUSD: $704,145,936, SOFID: $643,897,687, USD1: $484,102,665
 
 ## Alerts
 
@@ -52,8 +52,8 @@ Top validators by stake:
 
 | Run (UTC) | TPS | Slot time (ms) | SOL price ($) | TVL ($B) | DEX 24h ($M) |
 |-----------|-----|----------------|---------------|----------|---------------|
-| 2026-12-25T09:44 | 1528.17 | 216.6 | 62.1683 | 4.14 | 1385.87 |
 | 2026-12-25T16:57 | 1769.55 | 219.8 | 60.965 | 4.13 | 1415.10 |
+| 2026-12-25T21:49 | 1747.73 | 214.3 | 61.2968 | 4.11 | 1415.10 |
 
 ---
 _Sources: Solana JSON-RPC (public), DeFiLlama (TVL/DEX/stablecoins/prices). No API keys required._
