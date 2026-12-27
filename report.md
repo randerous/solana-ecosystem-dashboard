@@ -1,14 +1,14 @@
 # Solana Ecosystem Report (auto-updated)
 
-_Generated: 2026-12-27T16:45:13.018433+00:00 UTC — refreshed automatically; see `collector.py` and `history.jsonl`._
+_Generated: 2026-12-27T21:12:49.431412+00:00 UTC — refreshed automatically; see `collector.py` and `history.jsonl`._
 
 ## Network health
 
 - RPC health: `ok`
-- Slot: 486668140 | Block height: 464667407
-- Epoch: 1126 (54.66% complete)
-- TPS (recent sample): 2078.15
-- Slot time: 219.0 ms
+- Slot: 486742296 | Block height: 464741513
+- Epoch: 1126 (71.83% complete)
+- TPS (recent sample): 2076.4
+- Slot time: 212.8 ms
 
 ## Validators
 
@@ -29,15 +29,15 @@ Top validators by stake:
 
 ## Supply
 
-- Total: 639,977,912 SOL | Circulating: 596,691,626 SOL | Non-circulating: 43,286,286 SOL
+- Total: 639,977,822 SOL | Circulating: 596,691,535 SOL | Non-circulating: 43,286,287 SOL
 
 ## Market & ecosystem
 
-- SOL price: $60.6133 | implied market cap ≈ $36,167,443,611
-- Solana TVL (DeFiLlama): $4,108,126,885
+- SOL price: $60.4558 | implied market cap ≈ $36,073,468,683
+- Solana TVL (DeFiLlama): $4,127,318,743
 - DEX volume 24h: $908,110,209 (7d: $8,077,772,538, 24h change: -27.1%)
-- Stablecoins on Solana: $12,538,259,421
-  - USDC: $5,909,264,996, USDT: $1,838,467,258, USDGO: $1,244,882,227, PYUSD: $701,554,455, SOFID: $645,116,756, USD1: $483,940,727
+- Stablecoins on Solana: $12,541,909,499
+  - USDC: $5,910,323,038, USDT: $1,838,448,859, USDGO: $1,244,836,085, PYUSD: $701,768,673, SOFID: $648,185,084, USD1: $483,932,884
 
 ## Alerts
 
@@ -52,8 +52,8 @@ Top validators by stake:
 
 | Run (UTC) | TPS | Slot time (ms) | SOL price ($) | TVL ($B) | DEX 24h ($M) |
 |-----------|-----|----------------|---------------|----------|---------------|
-| 2026-12-27T09:42 | 1417.62 | 212.8 | 60.4004 | 4.09 | 997.57 |
 | 2026-12-27T16:45 | 2078.15 | 219.0 | 60.6133 | 4.11 | 908.11 |
+| 2026-12-27T21:12 | 2076.4 | 212.8 | 60.4558 | 4.13 | 908.11 |
 
 ---
 _Sources: Solana JSON-RPC (public), DeFiLlama (TVL/DEX/stablecoins/prices). No API keys required._
