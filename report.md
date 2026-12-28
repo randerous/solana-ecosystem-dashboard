@@ -1,14 +1,14 @@
 # Solana Ecosystem Report (auto-updated)
 
-_Generated: 2026-12-27T21:12:49.431412+00:00 UTC — refreshed automatically; see `collector.py` and `history.jsonl`._
+_Generated: 2026-12-28T01:27:14.342828+00:00 UTC — refreshed automatically; see `collector.py` and `history.jsonl`._
 
 ## Network health
 
 - RPC health: `ok`
-- Slot: 486742296 | Block height: 464741513
-- Epoch: 1126 (71.83% complete)
-- TPS (recent sample): 2076.4
-- Slot time: 212.8 ms
+- Slot: 486812776 | Block height: 464811969
+- Epoch: 1126 (88.14% complete)
+- TPS (recent sample): 1681.73
+- Slot time: 216.6 ms
 
 ## Validators
 
@@ -29,15 +29,15 @@ Top validators by stake:
 
 ## Supply
 
-- Total: 639,977,822 SOL | Circulating: 596,691,535 SOL | Non-circulating: 43,286,287 SOL
+- Total: 639,977,746 SOL | Circulating: 596,691,458 SOL | Non-circulating: 43,286,287 SOL
 
 ## Market & ecosystem
 
-- SOL price: $60.4558 | implied market cap ≈ $36,073,468,683
-- Solana TVL (DeFiLlama): $4,127,318,743
-- DEX volume 24h: $908,110,209 (7d: $8,077,772,538, 24h change: -27.1%)
-- Stablecoins on Solana: $12,541,909,499
-  - USDC: $5,910,323,038, USDT: $1,838,448,859, USDGO: $1,244,836,085, PYUSD: $701,768,673, SOFID: $648,185,084, USD1: $483,932,884
+- SOL price: $59.5586 | implied market cap ≈ $35,538,094,767
+- Solana TVL (DeFiLlama): $4,107,685,988
+- DEX volume 24h: $0 (7d: $0, 24h change: 0%)
+- Stablecoins on Solana: $12,597,469,224
+  - USDC: $5,964,989,509, USDT: $1,838,596,053, USDGO: $1,244,958,498, PYUSD: $702,440,032, SOFID: $648,103,275, USD1: $483,923,213
 
 ## Alerts
 
@@ -52,8 +52,8 @@ Top validators by stake:
 
 | Run (UTC) | TPS | Slot time (ms) | SOL price ($) | TVL ($B) | DEX 24h ($M) |
 |-----------|-----|----------------|---------------|----------|---------------|
-| 2026-12-27T16:45 | 2078.15 | 219.0 | 60.6133 | 4.11 | 908.11 |
 | 2026-12-27T21:12 | 2076.4 | 212.8 | 60.4558 | 4.13 | 908.11 |
+| 2026-12-28T01:27 | 1681.73 | 216.6 | 59.5586 | 4.11 | 0.00 |
 
 ---
 _Sources: Solana JSON-RPC (public), DeFiLlama (TVL/DEX/stablecoins/prices). No API keys required._
