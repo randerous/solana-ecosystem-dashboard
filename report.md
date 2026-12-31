@@ -1,14 +1,14 @@
 # Solana Ecosystem Report (auto-updated)
 
-_Generated: 2026-12-31T15:54:14.695740+00:00 UTC — refreshed automatically; see `collector.py` and `history.jsonl`._
+_Generated: 2026-12-31T21:39:53.773205+00:00 UTC — refreshed automatically; see `collector.py` and `history.jsonl`._
 
 ## Network health
 
 - RPC health: `ok`
-- Slot: 488250783 | Block height: 466249390
-- Epoch: 1130 (21.01% complete)
-- TPS (recent sample): 3342.23
-- Slot time: 223.9 ms
+- Slot: 488346556 | Block height: 466345136
+- Epoch: 1130 (43.17% complete)
+- TPS (recent sample): 2499.67
+- Slot time: 213.5 ms
 
 ## Validators
 
@@ -29,15 +29,15 @@ Top validators by stake:
 
 ## Supply
 
-- Total: 640,218,192 SOL | Circulating: 596,906,409 SOL | Non-circulating: 43,311,783 SOL
+- Total: 640,218,038 SOL | Circulating: 596,906,255 SOL | Non-circulating: 43,311,783 SOL
 
 ## Market & ecosystem
 
-- SOL price: $60.0900 | implied market cap ≈ $35,868,106,131
-- Solana TVL (DeFiLlama): $4,193,158,291
+- SOL price: $59.9400 | implied market cap ≈ $35,778,560,910
+- Solana TVL (DeFiLlama): $4,075,710,892
 - DEX volume 24h: $1,249,933,797 (7d: $7,974,591,127, 24h change: 9.65%)
-- Stablecoins on Solana: $12,357,179,155
-  - USDC: $5,758,827,821, USDT: $1,822,640,454, USDGO: $1,233,122,157, PYUSD: $683,160,236, SOFID: $648,586,392, USD1: $480,436,743
+- Stablecoins on Solana: $12,674,631,102
+  - USDC: $6,047,330,257, USDT: $1,842,707,689, USDGO: $1,233,156,531, PYUSD: $688,240,414, SOFID: $648,464,927, USD1: $480,475,189
 
 ## Alerts
 
@@ -52,8 +52,8 @@ Top validators by stake:
 
 | Run (UTC) | TPS | Slot time (ms) | SOL price ($) | TVL ($B) | DEX 24h ($M) |
 |-----------|-----|----------------|---------------|----------|---------------|
-| 2026-12-31T07:35 | 2343.7 | 222.2 | 61.0534 | 3.95 | 1174.84 |
 | 2026-12-31T15:54 | 3342.23 | 223.9 | 60.09 | 4.19 | 1249.93 |
+| 2026-12-31T21:39 | 2499.67 | 213.5 | 59.94 | 4.08 | 1249.93 |
 
 ---
 _Sources: Solana JSON-RPC (public), DeFiLlama (TVL/DEX/stablecoins/prices). No API keys required._
