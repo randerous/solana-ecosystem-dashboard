@@ -1,14 +1,14 @@
 # Solana Ecosystem Report (auto-updated)
 
-_Generated: 2027-01-01T17:58:09.190640+00:00 UTC — refreshed automatically; see `collector.py` and `history.jsonl`._
+_Generated: 2027-01-01T23:17:58.739145+00:00 UTC — refreshed automatically; see `collector.py` and `history.jsonl`._
 
 ## Network health
 
 - RPC health: `ok`
-- Slot: 488684762 | Block height: 466683231
-- Epoch: 1131 (21.47% complete)
-- TPS (recent sample): 2954.63
-- Slot time: 214.3 ms
+- Slot: 488773465 | Block height: 466771848
+- Epoch: 1131 (41.99% complete)
+- TPS (recent sample): 3633.35
+- Slot time: 212.8 ms
 
 ## Validators
 
@@ -29,15 +29,15 @@ Top validators by stake:
 
 ## Supply
 
-- Total: 640,278,168 SOL | Circulating: 597,000,174 SOL | Non-circulating: 43,277,994 SOL
+- Total: 640,278,014 SOL | Circulating: 597,000,018 SOL | Non-circulating: 43,277,995 SOL
 
 ## Market & ecosystem
 
-- SOL price: $60.8927 | implied market cap ≈ $36,352,947,727
-- Solana TVL (DeFiLlama): $4,128,114,157
+- SOL price: $58.4700 | implied market cap ≈ $34,906,591,075
+- Solana TVL (DeFiLlama): $4,093,745,364
 - DEX volume 24h: $1,376,495,948 (7d: $7,935,989,403, 24h change: 10.13%)
-- Stablecoins on Solana: $12,617,797,247
-  - USDC: $5,985,285,717, USDT: $1,842,596,994, USDGO: $1,233,292,398, PYUSD: $688,261,807, SOFID: $649,841,806, USD1: $480,489,554
+- Stablecoins on Solana: $12,595,947,861
+  - USDC: $5,963,366,949, USDT: $1,842,800,349, USDGO: $1,233,301,064, PYUSD: $687,955,788, SOFID: $649,851,821, USD1: $480,506,463
 
 ## Alerts
 
@@ -52,8 +52,8 @@ Top validators by stake:
 
 | Run (UTC) | TPS | Slot time (ms) | SOL price ($) | TVL ($B) | DEX 24h ($M) |
 |-----------|-----|----------------|---------------|----------|---------------|
-| 2027-01-01T09:58 | 1599.55 | 216.6 | 60.5975 | 4.11 | 1329.05 |
 | 2027-01-01T17:58 | 2954.63 | 214.3 | 60.8927 | 4.13 | 1376.50 |
+| 2027-01-01T23:17 | 3633.35 | 212.8 | 58.47 | 4.09 | 1376.50 |
 
 ---
 _Sources: Solana JSON-RPC (public), DeFiLlama (TVL/DEX/stablecoins/prices). No API keys required._
